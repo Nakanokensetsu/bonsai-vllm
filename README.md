@@ -7,7 +7,7 @@
 > - `PRISM_DP4A_DECODE=1`: dp4a GEMV for decode batches of <=4 rows
 > - `PRISM_AR_INT8=1`: int8 all-reduce for TP=2 prefill (Triton pack/unpack)
 >
-> Tested on 2x RTX 5070 12GB under WSL2 with stock vLLM 0.34.0 (torch 2.14.0+cu130). Full setup (bonsai_ext plugin, scripts; vLLM itself unpatched): [Nakanokensetsu/bonsai-27b-wsl-tp2](https://github.com/Nakanokensetsu/bonsai-27b-wsl-tp2)
+> Tested on 2x RTX 5070 12GB under WSL2 with stock vLLM 0.35.0 (torch 2.14.0+cu130). Full setup (bonsai_ext plugin, scripts; vLLM itself unpatched): [Nakanokensetsu/bonsai-27b-wsl-tp2](https://github.com/Nakanokensetsu/bonsai-27b-wsl-tp2)
 
 > **Work in progress.** Expect rough edges and breaking changes.
 
@@ -36,7 +36,7 @@ Aggregate tokens/s across all concurrent requests on one RTX PRO 6000 Blackwell 
 
 ## Without Docker
 
-(Upstream instructions below. For this fork on 2x 12 GB GPUs, use `setup.sh` in [Nakanokensetsu/bonsai-27b-wsl-tp2](https://github.com/Nakanokensetsu/bonsai-27b-wsl-tp2), which installs vLLM 0.34.0 and this branch.)
+(Upstream instructions below. For this fork on 2x 12 GB GPUs, use `setup.sh` in [Nakanokensetsu/bonsai-27b-wsl-tp2](https://github.com/Nakanokensetsu/bonsai-27b-wsl-tp2), which installs vLLM 0.35.0 and this branch.)
 
 Into an environment with vLLM 0.25.1 and the CUDA 13 toolkit (`nvcc`, which compiles the kernels on first use):
 
